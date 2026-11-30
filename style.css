@@ -120,3 +120,8 @@ td input.edit { width: 100%; min-width: 80px; font-size: 15px; padding: 8px; bor
 .mini { border: 0; border-radius: 8px; padding: 7px 10px; font-size: 14px; font-weight: 700; cursor: pointer; margin: 2px; background: #e8ebf1; color: var(--blue); }
 .mini.save { background: var(--blue); color: #fff; }
 .mini.del { background: #fbe9e7; color: var(--error); }
+
+/* Small links between the donor page and the admin page */
+.admin-link { text-align: center; margin: 8px 0 0; font-size: 13px; }
+.admin-link a { color: var(--muted); }
+.back-link { color: var(--gold); font-weight: 600; }
