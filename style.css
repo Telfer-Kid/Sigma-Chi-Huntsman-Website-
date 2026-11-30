@@ -1,0 +1,122 @@
+/* Look and feel for both pages. Sigma Chi blue + yellow. */
+:root {
+  --blue: #0b2d6b;
+  --blue-dark: #071d47;
+  --gold: #ffd100;
+  --gold-light: #fff6cc;
+  --bg: #f4f5f8;
+  --text: #1b1f27;
+  --muted: #5b6474;
+  --error: #b3261e;
+  --ok: #1e7a3c;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: transparent;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.wrap { max-width: 480px; margin: 0 auto; padding: 0 18px 40px; }
+.wrap.wide { max-width: 920px; }
+
+/* Top blue banner */
+.top { background: var(--blue); color: #fff; padding: 18px 18px 34px; border-bottom: 5px solid var(--gold); }
+.top-inner { max-width: 480px; margin: 0 auto; }
+.top-inner.wide { max-width: 920px; }
+.top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.brand { color: var(--gold); font-weight: 700; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; }
+.lang-btn {
+  background: transparent; color: var(--gold); border: 1.5px solid var(--gold);
+  border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+h1 { font-size: 26px; line-height: 1.2; margin: 14px 0 4px; }
+.sub { margin: 0; opacity: .88; font-size: 15px; }
+
+/* White cards */
+.card { background: #fff; border-radius: 14px; padding: 20px; margin-top: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.total-card { margin-top: -20px; text-align: center; border-top: 4px solid var(--gold); }
+.total-label { color: var(--muted); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; }
+.total-amount { color: var(--blue); font-size: 40px; font-weight: 800; }
+
+/* Form */
+label { display: block; font-weight: 600; margin: 14px 0 6px; }
+input[type=text], input[type=password], input[type=search] {
+  width: 100%; font-size: 18px; padding: 14px; border: 1.5px solid #c9ced8; border-radius: 10px; background: #fff;
+}
+input:focus { outline: 3px solid var(--gold); border-color: var(--blue); }
+.money { position: relative; }
+.money span { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 18px; }
+.money input { padding-left: 32px; }
+
+.btn {
+  display: block; width: 100%; margin-top: 20px; padding: 16px; border: 0; border-radius: 12px;
+  background: var(--blue); color: #fff; font-size: 18px; font-weight: 700; cursor: pointer;
+}
+.btn:disabled { opacity: .6; cursor: default; }
+.btn-small { display: inline-block; width: auto; margin: 0; padding: 10px 16px; font-size: 15px; }
+.btn-gold { background: var(--gold); color: var(--blue-dark); }
+.error { color: var(--error); font-weight: 600; margin: 10px 0 0; min-height: 1.3em; }
+
+/* Step 2 */
+.send-label { text-align: center; color: var(--muted); font-weight: 600; margin: 0; }
+.send-amount { text-align: center; color: var(--blue); font-size: 50px; font-weight: 800; margin: 2px 0 10px; }
+.email-box {
+  display: flex; align-items: center; gap: 8px; background: var(--gold-light);
+  border: 1.5px dashed var(--gold); border-radius: 10px; padding: 10px 10px 10px 14px;
+}
+.email-box .email { flex: 1; font-weight: 700; font-size: 16px; word-break: break-all; }
+.copy-btn {
+  border: 0; border-radius: 8px; background: var(--blue); color: #fff; font-weight: 700;
+  font-size: 15px; padding: 10px 14px; cursor: pointer; white-space: nowrap;
+}
+.copy-btn.copied { background: var(--ok); }
+ol.steps { padding-left: 22px; margin: 16px 0 0; }
+ol.steps li { margin: 9px 0; }
+.thanks { text-align: center; color: var(--ok); font-weight: 700; margin-top: 18px; }
+
+.hidden { display: none !important; }
+footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 26px; }
+
+/* Admin page */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stat { background: #fff; border-radius: 12px; padding: 14px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.stat .n { color: var(--blue); font-size: 24px; font-weight: 800; }
+.stat .l { color: var(--muted); font-size: 13px; }
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 16px; }
+.toolbar input { flex: 1; min-width: 180px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { padding: 10px 8px; border-bottom: 1px solid #e5e8ee; text-align: left; }
+th { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+td.amt { font-weight: 700; white-space: nowrap; }
+tr.got { background: #eef8f1; }
+input[type=checkbox] { width: 22px; height: 22px; cursor: pointer; }
+
+/* Crest logo */
+.logo-box { display: flex; justify-content: center; margin: 14px 0 4px; }
+.logo-box img { width: 260px; max-width: 80%; height: auto; }
+.top h1, .top .sub { text-align: center; }
+
+/* First + last name side by side */
+.name-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.name-row label { margin-top: 14px; }
+
+/* "Where does my money go" link */
+.learn { display: block; text-align: center; margin-top: 16px; padding: 14px; border-radius: 12px;
+  background: #fff; border: 1.5px solid var(--gold); color: var(--blue); font-weight: 700; text-decoration: none; }
+.learn:hover { background: var(--gold-light); }
+
+/* Admin edit mode */
+td input.edit { width: 100%; min-width: 80px; font-size: 15px; padding: 8px; border: 1.5px solid #c9ced8; border-radius: 8px; }
+.act { white-space: nowrap; }
+.mini { border: 0; border-radius: 8px; padding: 7px 10px; font-size: 14px; font-weight: 700; cursor: pointer; margin: 2px; background: #e8ebf1; color: var(--blue); }
+.mini.save { background: var(--blue); color: #fff; }
+.mini.del { background: #fbe9e7; color: var(--error); }
